@@ -136,6 +136,8 @@ Grundregel: Hauptgärung mit Kopfraum (Schaum), danach **randvoll** lagern (CO�
 - Bodensatz sichtbar machen: Taschenlampe seitlich unten.
 - Nach Gärende: 1–3 Wochen setzt sich die Hefe, vollständige Klärung Wochen bis Monate.
 - Kühl (5–10 °C) beschleunigt Klärung.
+- **Kühlschrank (2–5 °C)**: noch schneller, meist 1–3 Wochen. Beim Abkühlen zieht der Met Flüssigkeit aus dem Gärröhrchen zurück → Röhrchen mit Schwefel-/Desinfektionslösung oder Wodka füllen (kein Leitungswasser), oder festen Stopfen nehmen (Gärung muss sicher durch sein).
+- Kälte bremst die Reifung → nach dem Klären abziehen und bei Keller-/Raumtemperatur reifen lassen.
 
 ## Reifung
 
