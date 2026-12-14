@@ -13,5 +13,5 @@ Notizen, Rezepte und Gärprotokolle zum Met-Brauen.
 
 | Ansatz | Start | Status |
 |---|---|---|
-| [2026-10 Met #1](protokoll/2026-10-met-1.md) | ca. 2026-10-17 | Restgärung im Glasballon (Stand 2026-12-06) |
+| [2026-10 Met #1](protokoll/2026-10-met-1.md) | ca. 2026-10-17 | Gärung durch, 1,0 °P stabil (Stand 2026-12-14) |
 | [2026-12 Met #2](protokoll/2026-12-met-2.md) – Wiederholung von Met #1 | geplant | |
