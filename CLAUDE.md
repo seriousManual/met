@@ -16,4 +16,5 @@ Hobby-Projekt: Met (Honigwein) brauen. Sprache: Deutsch.
 - Gärballon (Glas)
 - Speidel-Gärfässer 30 L (HDPE)
 - Abzieher mit Trubstopp
+- Kühlschrank mit eingebautem Holzboden (von untergäriger Bier-Gärung), trägt einen vollen Ballon → zum Klären nutzbar
 - Erfahrung vom Bierbrauen
