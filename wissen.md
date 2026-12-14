@@ -55,7 +55,13 @@ Regeln:
 - Dosis ca. 0,1 g/l (≈ 50–60 mg/l). Wein darf 150–200 mg/l haben. Kritisch nur bei Sulfit-Unverträglichkeit.
 - In etwas Wasser lösen, ins Zielgefäß geben.
 - **Nicht schwefeln, solange die Gärung noch läuft** (sonst bleibt sie halb stehen).
-- Schwefel verbraucht sich über Monate → vor dem Abfüllen/Nachsüßen nachdosieren.
+- Schwefel verbraucht sich über Monate (bindet an Sauerstoff/Inhaltsstoffe, Rest entweicht) → vor dem Abfüllen/Nachsüßen nachdosieren.
+- **Faustregel Nachschwefeln** (ohne SO₂-Messset):
+  - Letzte Dosis < ca. 4 Wochen her → nicht nachschwefeln
+  - Abziehen/Abfüllen 1–3 Monate nach letzter Dosis → **halbe Dosis** (ca. 0,05 g/l)
+  - Lange Lagerung im Ballon → etwa alle 3 Monate halbe Dosis, am besten beim Abziehen
+  - Nachsüßen mit Sorbat → Schwefel gehört immer dazu (halbe Dosis, wenn kürzlich geschwefelt)
+- Zu viel: stechender Geruch (Streichholz) → nicht mehr nachlegen; verfliegt teils mit Zeit/Belüften im Glas.
 - **Vitamin C nur zusammen mit Schwefel** – allein fördert es Oxidation (Wasserstoffperoxid).
 
 Weglassen möglich, wenn: trocken durchgegoren, sauber gearbeitet, randvolle Gefäße, kühl gelagert, innerhalb weniger Monate getrunken.
